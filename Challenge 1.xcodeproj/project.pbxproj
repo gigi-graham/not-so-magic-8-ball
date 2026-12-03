@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		D2AD4DB82F69A17900871B10 /* Challenge 1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Challenge 1.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D2A370662F783838006008C5 /* Challenge 1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Challenge 1.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,8 @@
 			isa = PBXGroup;
 			children = (
 				D2AD4DBA2F69A17900871B10 /* Challenge 1 */,
-				D2AD4DB92F69A17900871B10 /* Products */,
+				D2A370662F783838006008C5 /* Challenge 1.app */,
 			);
-			sourceTree = "<group>";
-		};
-		D2AD4DB92F69A17900871B10 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				D2AD4DB82F69A17900871B10 /* Challenge 1.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -67,7 +59,7 @@
 			packageProductDependencies = (
 			);
 			productName = "Challenge 1";
-			productReference = D2AD4DB82F69A17900871B10 /* Challenge 1.app */;
+			productReference = D2A370662F783838006008C5 /* Challenge 1.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +87,7 @@
 			mainGroup = D2AD4DAF2F69A17900871B10;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = D2AD4DB92F69A17900871B10 /* Products */;
+			productRefGroup = D2AD4DAF2F69A17900871B10;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -256,6 +248,8 @@
 				DEVELOPMENT_TEAM = N5CVV6P4NN;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Not So Magic 8-Ball";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera will be used for Magic 8-Ball events.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +282,8 @@
 				DEVELOPMENT_TEAM = N5CVV6P4NN;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Not So Magic 8-Ball";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Camera will be used for Magic 8-Ball events.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
